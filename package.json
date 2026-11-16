@@ -1,0 +1,14 @@
+{
+  "name": "daily-js-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A practical daily JavaScript practice repository",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "day": "node scripts/new-day.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
