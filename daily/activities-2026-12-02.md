@@ -4,3 +4,4 @@ Activity 3 - 2026-12-02
 Activity 4 - 2026-12-02
 Activity 5 - 2026-12-02
 Activity 6 - 2026-12-02
+Activity 7 - 2026-12-02
