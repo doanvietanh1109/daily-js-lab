@@ -24,3 +24,4 @@ Activity 23 - 2026-12-14
 Activity 24 - 2026-12-14
 Activity 25 - 2026-12-14
 Activity 26 - 2026-12-14
+Activity 27 - 2026-12-14
